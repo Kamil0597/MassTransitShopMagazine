@@ -73,8 +73,8 @@ namespace Magazyn
             {
                 var host = cfg.Host(new Uri("rabbitmq://ostrich.lmq.cloudamqp.com/xbgnncht"), h =>
                 {
-                    h.Username("xbgnncht");
-                    h.Password("KCR-knMzxad3qG41vnwjKxnwnD9-Ud8e");
+                    h.Username("Username");
+                    h.Password("Password");
                 });
 
                 cfg.ReceiveEndpoint("magazyn_queue", e =>
