@@ -88,8 +88,8 @@ W pliku startowym aplikacji znajduje się domyślna konfiguracja połączenia z 
 ```csharp
 var host = cfg.Host(new Uri("rabbitmq://ostrich.lmq.cloudamqp.com/xbgnncht"), h =>
 {
-    h.Username("xbgnncht");
-    h.Password("KCR-knMzxad3qG41vnwjKxnwnD9-Ud8e");
+    h.Username("username");
+    h.Password("Password");
 });
 ```
 
